@@ -54,6 +54,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): no logo: panasonic.com and holdings.panasonic answer 403 to automated reads (https://www.panasonic.com/global/home.html, https://holdings.panasonic/global/), brand rules unreadable; owner unreadable, so the notice says 'their respective owner' (the previous text named Panasonic Holdings Corporation, not re-checked).
 - Forum: no dedicated topic, no post from this module's work; one recap per
   wave in /t/10385, posted by the main session.
 - Reuse: florianholzapfel/panasonic-viera (MIT) is Python, so its requests,

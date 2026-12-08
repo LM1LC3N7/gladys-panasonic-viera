@@ -113,5 +113,6 @@ the power key as is, without reading the state.
 
 Logic ported to JavaScript from
 [panasonic-viera](https://github.com/florianholzapfel/panasonic-viera) by
-Florian Holzapfel (MIT license). Panasonic and Viera are trademarks of
-Panasonic Holdings Corporation, used only to name the compatible products.
+Florian Holzapfel (MIT license).
+
+Panasonic and Viera, and their logos, are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Panasonic.

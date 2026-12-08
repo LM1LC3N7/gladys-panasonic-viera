@@ -78,8 +78,7 @@ real handlers against the SDK's fake Gladys.
   [LM1LC3N7/gladys-denon-avr](https://github.com/LM1LC3N7/gladys-denon-avr)
   (same author, Apache-2.0).
 
-Panasonic and Viera are trademarks of Panasonic Holdings Corporation, used here
-only to name the compatible products.
+Panasonic and Viera, and their logos, are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Panasonic.
 
 ## Releasing
 

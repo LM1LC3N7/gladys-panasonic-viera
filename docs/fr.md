@@ -123,6 +123,6 @@ envoie la touche marche/arrêt telle quelle, sans lire l'état.
 
 Logique portée en JavaScript depuis
 [panasonic-viera](https://github.com/florianholzapfel/panasonic-viera) de
-Florian Holzapfel (licence MIT). Panasonic et Viera sont des marques de
-Panasonic Holdings Corporation, citées seulement pour nommer les produits
-compatibles.
+Florian Holzapfel (licence MIT).
+
+Panasonic et Viera, ainsi que leurs logos, sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec Panasonic ni approuvée par Panasonic.
